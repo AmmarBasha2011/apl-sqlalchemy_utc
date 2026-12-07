@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_utc",
+  "package": "SQLAlchemy-Utc",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_utc — مكتبة sqlalchemy_utc للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_utc للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_utc.",
+  "entry": "sqlalchemy_utc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SQLAlchemy-Utc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_utc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_utc"
+}
